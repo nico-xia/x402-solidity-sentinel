@@ -1,0 +1,37 @@
+{
+  "name": "x402-solidity-sentinel",
+  "version": "1.0.0",
+  "description": "KYC-free, x402-monetized defensive Solidity static security analyzer API and MCP server paying Base USDC directly to EVM wallets.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "bin": {
+    "x402-solidity-sentinel": "./src/index.ts",
+    "x402-solidity-sentinel-mcp": "./src/mcp.ts"
+  },
+  "scripts": {
+    "start": "node src/index.ts",
+    "dev": "node --watch src/index.ts",
+    "mcp": "node src/mcp.ts",
+    "test": "node --test test/*.test.ts",
+    "test:unit": "node --test test/analyzer.test.ts test/x402.test.ts",
+    "test:integration": "node --test test/server.integration.test.ts test/fetch-handler.test.ts"
+  },
+  "keywords": [
+    "x402",
+    "x402-bazaar",
+    "x402scan",
+    "base",
+    "usdc",
+    "solidity",
+    "smart-contract-security",
+    "static-analysis",
+    "defensive-security",
+    "mcp",
+    "mcp-server",
+    "openapi",
+    "http-402"
+  ]
+}

@@ -1,0 +1,19 @@
+name = "x402-solidity-sentinel"
+main = "src/worker.ts"
+compatibility_date = "2025-03-01"
+
+[observability]
+enabled = true
+
+[vars]
+X402_NETWORK = "eip155:8453"
+X402_FACILITATOR_URL = "https://api.cdp.coinbase.com/platform/v2/x402"
+PAY_TO_ADDRESS = "0x681fe2a52ecee7291c06fc95ee4a0a6dbf625cbc"
+PRICE_SCAN_FULL_USDC_ATOMIC = "100000"
+X402_AUTO_SETTLE = "true"
+UPSTREAM_TIMEOUT_MS = "12000"
+
+# Set production secrets via Wrangler CLI (never commit secrets):
+#   npx wrangler secret put CDP_API_KEY_ID
+#   npx wrangler secret put CDP_API_KEY_SECRET
+#   npx wrangler secret put X402_FACILITATOR_AUTH_HEADER
